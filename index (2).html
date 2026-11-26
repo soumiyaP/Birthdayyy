@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9e5">
+<title>Happy 25th, Sai ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#493c3b;--muted:#8e7773;--rose:#c77e80;--rose-dark:#a65f66;--cream:#fffaf6;--pink:#f5dedb;--gold:#d5aa70}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"DM Sans",sans-serif;background:radial-gradient(circle at 15% 15%,#fff8f2 0 2px,transparent 3px),radial-gradient(circle at 85% 30%,#fff8f2 0 2px,transparent 3px),linear-gradient(145deg,#f8e9e5,#f4e3df 55%,#f9eee8);background-size:34px 34px,46px 46px,auto}
+button{font:inherit}
+.screen{min-height:100vh;display:none;align-items:center;justify-content:center;padding:34px 18px}
+.screen.active{display:flex;animation:appear .7s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.intro{width:min(100%,540px);text-align:center}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-dark);font-weight:700}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:500}
+h1{font-size:clamp(2.8rem,10vw,5.2rem);line-height:1.02;margin:13px 0 8px}
+h1 em{color:var(--rose-dark);font-weight:500}
+.sub{color:var(--muted);font-size:1rem;line-height:1.65;margin:0 auto;max-width:34ch}
+.cake-wrap{margin:30px auto 24px;position:relative;width:270px;height:255px;display:flex;align-items:flex-end;justify-content:center}
+.cake{position:relative;width:220px;height:145px;margin-bottom:12px}
+.plate{position:absolute;bottom:0;left:0;width:220px;height:17px;border-radius:50%;background:#e7c5bd;box-shadow:0 5px 0 #d6aaa2}
+.layer{position:absolute;left:19px;width:182px;border-radius:15px 15px 10px 10px;box-shadow:inset 0 -7px 0 rgba(170,100,100,.08)}
+.layer.bottom{height:65px;bottom:13px;background:#e6a7a0}
+.layer.top{height:52px;bottom:72px;background:#f7c8bd;border-radius:17px 17px 9px 9px}
+.icing{position:absolute;left:19px;bottom:108px;width:182px;height:19px;border-radius:12px 12px 5px 5px;background:#fff3e9}
+.drip{position:absolute;top:12px;width:15px;height:20px;border-radius:0 0 10px 10px;background:#fff3e9}
+.drip:nth-child(1){left:27px;height:24px}.drip:nth-child(2){left:62px;height:16px}.drip:nth-child(3){left:103px;height:25px}.drip:nth-child(4){right:30px;height:18px}
+.candle{appearance:none;border:0;padding:0;position:absolute;z-index:10;left:50%;bottom:126px;transform:translateX(-50%);width:22px;height:62px;border-radius:5px 5px 2px 2px;background:transparent;cursor:pointer;outline:none;touch-action:manipulation}
+.candle:focus-visible{outline:3px solid var(--rose-dark);outline-offset:7px}.candle::after{content:"";position:absolute;left:4px;bottom:0;width:14px;height:53px;border-radius:5px 5px 2px 2px;background:repeating-linear-gradient(135deg,#fff 0 7px,#d88c91 7px 13px)}.flame,.smoke{pointer-events:none}
+.flame{position:absolute;left:50%;top:-29px;transform:translateX(-50%);width:17px;height:26px;border-radius:55% 45% 55% 45%;background:radial-gradient(ellipse at 50% 70%,#fff6c7 0 23%,#ffd06e 25% 58%,#ef9c51 61%);filter:drop-shadow(0 0 9px #f5bd72);animation:flicker .8s infinite alternate;transform-origin:50% 100%}
+@keyframes flicker{from{rotate:-5deg;scale:.95 1.04}to{rotate:5deg;scale:1.04 .96}}
+.candle.blown .flame{display:none}
+.smoke{display:none;position:absolute;top:-31px;left:2px;width:10px;height:25px;border-right:2px solid #bba9a4;border-radius:50%;transform:rotate(25deg);animation:smoke 1.2s ease-out}
+.candle.blown .smoke{display:block}
+@keyframes smoke{to{opacity:0;transform:translate(8px,-24px) rotate(35deg)}}
+.tap-note{font-size:.83rem;color:var(--muted);margin:0 0 18px}
+.primary{border:0;border-radius:999px;background:var(--rose-dark);color:white;padding:13px 25px;box-shadow:0 7px 18px #a65f662b;cursor:pointer;transition:transform .2s,background .2s}
+.primary:hover{background:#925158;transform:translateY(-2px)}
+.primary:focus-visible,.text-button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.primary:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.hidden{display:none!important}
+.letter-screen{align-items:flex-start;padding:30px 16px 60px}
+.letter{width:min(100%,720px);margin:auto;background:rgba(255,250,246,.94);border:1px solid #ead5ce;border-radius:5px;padding:clamp(25px,6vw,58px);box-shadow:0 18px 55px #8b5c5320;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #f0dfd8;pointer-events:none}
+.letter-head{text-align:center;margin-bottom:28px;position:relative}
+.letter-head .small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-dark)}
+.letter-head h2{font-size:clamp(2rem,7vw,3.2rem);margin:9px 0 0}
+.letter-body{position:relative;font-size:1rem;line-height:1.85;color:#594a47;white-space:normal}
+.letter-body p{margin:0 0 17px}
+.letter-body .signoff{margin-top:25px;color:var(--rose-dark);font-family:"Playfair Display",Georgia,serif;font-size:1.25rem}
+.footer{text-align:center;color:var(--muted);font-size:.78rem;margin-top:25px;position:relative}
+.text-button{background:none;border:0;color:var(--rose-dark);text-decoration:underline;text-underline-offset:4px;cursor:pointer;margin-top:20px}
+.sparkle{position:fixed;pointer-events:none;z-index:4;font-size:18px;animation:floatUp 1.8s ease-out forwards}
+@keyframes floatUp{from{opacity:0;transform:translateY(0) scale(.7) rotate(0)}to{opacity:0;transform:translateY(-150px) scale(1.3) rotate(35deg)}}
+@media(max-width:420px){.cake-wrap{transform:scale(.9);margin:15px auto 8px;height:235px}.letter-body{font-size:.96rem;line-height:1.78}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <section class="screen active" id="birthday">
+    <div class="intro">
+      <div class="eyebrow">A little something for you</div>
+      <h1>Happy 25th,<br><em>Sai!</em></h1>
+      <p class="sub">A whole quarter of a century of you. Here's to all the lovely things waiting ahead. ♡</p>
+      <div class="cake-wrap" aria-label="A birthday cake with one candle">
+        <div class="cake">
+          <div class="plate"></div>
+          <div class="layer bottom"></div>
+          <div class="layer top"></div>
+          <div class="icing"><i class="drip"></i><i class="drip"></i><i class="drip"></i><i class="drip"></i></div>
+          <button class="candle" id="candle" type="button" aria-label="Blow out the candle">
+            <span class="flame"></span><span class="smoke"></span>
+          </button>
+        </div>
+      </div>
+      <p class="tap-note" id="hint">Make a wish and tap the candle to blow it out ✨</p>
+      <button class="primary" id="openLetter">Open your letter ♡</button>
+    </div>
+  </section>
+
+  <section class="screen letter-screen" id="letterScreen">
+    <article class="letter">
+      <header class="letter-head">
+        <div class="small">A little note for my favourite girl</div>
+        <h2>To Sai, with love ♡</h2>
+      </header>
+      <div class="letter-body">
+        <p>Hey Sai! ❤️</p>
+        <p>First of all, a very very happy silver jubilee to you! 25 years, girl! Wishing you all the happiness, love and glory in the world.</p>
+        <p>I don't know why but your birthday feels a little more exciting to me this year. Maybe because you're the first one among us to turn 25. The number feels so big but then our hearts are still like little kids. I'm just so happy that I get to be a part of your life and wish you on every birthday. I really hope that somehow we get to celebrate either your birthday or mine in person next year. I would love that!</p>
+        <p>On your birthday, I just want to tell you how thankful I am to have you in my life. You've been such a big part of my life from a very young age and there are so many good things I've picked up from you over the years. So many little habits and traits that I admire and have probably picked up without even realising. And one thing I've definitely learnt from you is how to be a good friend. I hope I continue to be one because I've learnt from the best.</p>
+        <p>You know, as we grow older and meet different people and experience different friendships, I think I keep realising more and more how lucky I've been to have you. I always knew you were a great friend, but I think life has made me understand that even more. And honestly, I don't think I'll ever stop being grateful for finding a friend like you.</p>
+        <p>Life has had its own ups and downs and you've been one person who's stuck around through so much of it. I've always found you so inspiring, the way you handle things, get through difficult times and still keep going after everything you want. I genuinely hope you reach all the places you've dreamt of and so much more. And whatever age we turn, I hope you know I'll always be the loudest person cheering for you.</p>
+        <p>Maybe adulthood has taken us from talking every day to now catching up whenever we get the time, but that really hasn't changed how much I love you. There's honestly not a single day I don't think about you. You're in so many of my everyday conversations and I talk about you to my friends more often than you probably know. It's funny how you're miles away but still such a big part of my everyday life.</p>
+        <p>And Sai, if you ever feel like you have nobody, I hope you remember you have me. Always. I never feel like I have absolutely nobody because somewhere I know I can count on you. And I want you to have that same feeling too. No matter what life looks like or where we are, you'll always have me.</p>
+        <p>I'm just so happy I got to grow up with you and have you in my life. I have so much love and respect for you and I hope this 25th year brings you all the good things you deserve.</p>
+        <p>Happiest birthday once again, Sai! Keep shining, keep growing and please never stop being you.</p>
+        <p>I really really hope we get to meet soon.</p>
+        <p class="signoff">Lots and lots of love,<br>Soumya ❤️</p>
+      </div>
+      <div class="footer">Made with lots of love, just for you.</div>
+    </article>
+  </section>
+</main>
+<script>
+const candle=document.getElementById('candle');
+const openButton=document.getElementById('openLetter');
+const hint=document.getElementById('hint');
+const birthday=document.getElementById('birthday');
+const letterScreen=document.getElementById('letterScreen');
+let blown=false;
+function celebrate(){
+  if(blown)return;
+  blown=true;
+  candle.classList.add('blown');
+  hint.textContent="Yay! Hope your wish comes true ♡";
+  openButton.disabled=false;
+  openButton.classList.add('ready');
+  for(let i=0;i<18;i++){
+    const s=document.createElement('span');
+    s.className='sparkle';
+    s.textContent=['♡','✦','✧','♥'][i%4];
+    s.style.left=(8+Math.random()*84)+'vw';
+    s.style.top=(45+Math.random()*35)+'vh';
+    s.style.color=['#b96f78','#d5aa70','#fff'][i%3];
+    s.style.animationDelay=(Math.random()*.45)+'s';
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),2300);
+  }
+}
+candle.addEventListener('click', celebrate);
+openButton.addEventListener('click', () => {
+  birthday.classList.remove('active');
+  letterScreen.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>
